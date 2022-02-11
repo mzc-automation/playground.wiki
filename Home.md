@@ -22,5 +22,16 @@
 3. 개발
 4. 테스트
 5. 배포
+***
 
+
+### TO-DO
+1. auto-convert
+   - _ora2pg_
+   - _any2tomcat_
+2. auto-probe
+3. auto-test
+4. autoy
+   - _sql binder_
+5. mmf-online
 
