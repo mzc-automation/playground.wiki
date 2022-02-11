@@ -7,7 +7,7 @@
 
 
 ### Configuration 
-1. 로컬에 [개발환경 구성]() 
+1. 로컬에 [개발환경 구성](https://github.com/mzc-automation/playground/wiki/%EA%B0%9C%EB%B0%9C%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1) 
 2. AWS 개인 계정에 [인프라 구성]()
    - jenkins
    - code build
