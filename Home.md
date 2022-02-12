@@ -27,14 +27,14 @@
 
 ### TO-DO
 1. auto-convert
-   - _ora2pga_
-   - _any2tomcat_
+   - [_ora2pga_](https://github.com/mzc-automation/ora2pga)
+   - [_any2tomcat_](https://github.com/mzc-automation/any2tomcat)
 2. auto-assessment
-   - _probe_
+   - [_probe_](https://github.com/mzc-automation/probe)
 3. auto-test
-   - _unitest_
+   - [_unitest_](https://github.com/mzc-automation/unitest)
 4. autoy
-   - _sql-binder_
+   - [_sql-binder_]https://github.com/mzc-automation/sql-binder)
 5. auto-management
-   - _mmf-online_
+   - [_mmf-online_](https://github.com/mzc-automation/mmf-online)
 
