@@ -22,6 +22,7 @@
 3. [개발](https://github.com/mzc-automation/playground/wiki/%EA%B0%9C%EB%B0%9C)
 4. [테스트](https://github.com/mzc-automation/playground/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8)
 5. [배포](https://github.com/mzc-automation/playground/wiki/%EB%B0%B0%ED%8F%AC)
+※ 각 단계별 리뷰
 ***
 
 
