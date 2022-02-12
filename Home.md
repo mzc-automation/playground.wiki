@@ -29,9 +29,12 @@
 1. auto-convert
    - _ora2pg_
    - _any2tomcat_
-2. auto-probe
+2. auto-assessment
+   - _probe_
 3. auto-test
+   - _unitest_
 4. autoy
    - _sql binder_
-5. mmf-online
+5. auto-management
+   - _mmf-online_
 
