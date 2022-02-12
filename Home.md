@@ -27,7 +27,7 @@
 
 ### TO-DO
 1. auto-convert
-   - _ora2pg_
+   - _ora2pga_
    - _any2tomcat_
 2. auto-assessment
    - _probe_
