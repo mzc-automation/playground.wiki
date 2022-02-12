@@ -34,7 +34,7 @@
 3. auto-test
    - [_unitest_](https://github.com/mzc-automation/unitest)
 4. autoy
-   - [_sql-binder_]https://github.com/mzc-automation/sql-binder)
+   - [_sql-binder_](https://github.com/mzc-automation/sql-binder)
 5. auto-management
    - [_mmf-online_](https://github.com/mzc-automation/mmf-online)
 
