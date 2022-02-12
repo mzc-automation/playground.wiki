@@ -11,7 +11,7 @@
 2. AWS 개인 계정에 [인프라 구성](https://github.com/mzc-automation/playground/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EA%B5%AC%EC%84%B1)
    - jenkins
    - code build
-   - ec2/ecs/lb/db
+   - ec2/ecs/lb/db, etc..
 3. Github에 [소스 코드 통합 관리](https://github.com/mzc-automation/playground/wiki/%EC%86%8C%EC%8A%A4-%EC%BD%94%EB%93%9C-%ED%86%B5%ED%95%A9-%EA%B4%80%EB%A6%AC)
 ***
 
