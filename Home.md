@@ -34,7 +34,7 @@
 3. auto-test
    - _unitest_
 4. autoy
-   - _sql binder_
+   - _sql-binder_
 5. auto-management
    - _mmf-online_
 
